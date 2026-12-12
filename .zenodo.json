@@ -3,12 +3,34 @@
   "upload_type": "software",
   "description": "Stata code for a cross-sectional analysis of the most recent Demographic and Health Surveys (2019–2023) of Burkina Faso, Côte d'Ivoire, Gabon, Ghana, Kenya, Mozambique and Senegal, comparing lifetime cervical and breast cancer screening and HIV testing between immigrant and native-born women aged 15–49 years (multilevel logistic regression with survey weights). No DHS microdata are included; they are available from the DHS Program on registration.",
   "creators": [
-    {"name": "Houvessou, Gbenankpon M.", "affiliation": "Columbia University Irving Medical Center"},
-    {"name": "Freitas da Silveira, Mariângela", "affiliation": "Federal University of Pelotas"},
-    {"name": "Waldman, Eliseu Alves", "affiliation": "University of São Paulo"},
-    {"name": "Mahoche, Manuel", "affiliation": "University of São Paulo; Lúrio University", "orcid": "0000-0002-9784-6402"}
+    {
+      "name": "Houvessou, Gbenankpon M.",
+      "affiliation": "Columbia University Irving Medical Center",
+      "orcid": "0000-0003-3401-2547"
+    },
+    {
+      "name": "Freitas da Silveira, Mariângela",
+      "affiliation": "Federal University of Pelotas"
+    },
+    {
+      "name": "Waldman, Eliseu Alves",
+      "affiliation": "University of São Paulo",
+      "orcid": "0000-0001-7807-6898"
+    },
+    {
+      "name": "Mahoche, Manuel",
+      "affiliation": "University of São Paulo; Lúrio University",
+      "orcid": "0000-0002-9784-6402"
+    }
   ],
   "license": "MIT",
-  "keywords": ["immigrant women", "cervical cancer screening", "breast cancer screening", "HIV testing", "sub-Saharan Africa", "Demographic and Health Surveys"],
+  "keywords": [
+    "immigrant women",
+    "cervical cancer screening",
+    "breast cancer screening",
+    "HIV testing",
+    "sub-Saharan Africa",
+    "Demographic and Health Surveys"
+  ],
   "access_right": "open"
 }
