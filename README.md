@@ -1,8 +1,22 @@
 # Disparities in cervical and breast cancer screening and HIV testing among immigrant African women in seven sub-Saharan African countries
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25131686.svg)](https://doi.org/10.5281/zenodo.25131686)
+
 Analysis code (Stata) for: Houvessou GM, Silveira MF, Waldman EA, Mahoche M. *Disparities in cervical and breast cancer screening and HIV testing among immigrant African women in seven sub-Saharan African countries: a cross-sectional study.*
 
 No DHS microdata and no individual-level derived data are included in this repository.
+
+## Abstract
+
+**Background:** International migration has increased substantially in recent decades, with women comprising approximately 48% of international migrants globally. We assessed whether African immigrant women in seven sub-Saharan African (SSA) countries are less likely to undergo cervical and breast cancer screening and HIV testing compared to non-immigrants, as observed in high-income countries.
+
+**Methods:** We conducted a cross-sectional study using recent (2019–2023) Demographic and Health Surveys (DHS) data from Burkina Faso, Côte d'Ivoire, Gabon, Ghana, Kenya, Mozambique, and Senegal. The studied population was women aged 15 to 49 years. The exposure variable was women's immigration status, and the outcomes were lifetime cervical and breast cancer screening and HIV testing. We used multilevel logistic regression, accounting for survey weights, to estimate unadjusted and adjusted odds ratios.
+
+**Findings:** In Burkina Faso, Ghana, and Senegal, no statistically significant differences were found for any outcome. In Côte d'Ivoire, immigrant women had 80% (AOR: 0.2; 95% CI: 0.1–0.6) and 50% (AOR: 0.5; 95% CI: 0.4–0.6) lower odds of being screened for breast cancer and tested for HIV, respectively. In Kenya, immigrant women had 70% lower odds of being screened for cervical cancer (AOR: 0.3; 95% CI: 0.1–0.9) and 50% lower odds of being tested for HIV (AOR: 0.5; 95% CI: 0.3–0.8). In Gabon, immigrant women had 40% (AOR: 0.6; 95% CI: 0.4–0.8) and 30% (AOR: 0.7; 95% CI: 0.7–0.8) lower odds of being screened for cervical cancer and tested for HIV, respectively. In Mozambique, the odds of breast cancer screening were higher among immigrant women, but the estimate was imprecise and not statistically significant (AOR: 2.0; 95% CI: 0.9–4.7).
+
+**Interpretation:** Immigrant women who resided in Côte d'Ivoire, Gabon and Kenya were less likely to screen for cervical or breast cancer or test for HIV than native-born women. In Mozambique, the higher point estimate for breast cancer screening among immigrant women was not statistically significant and should be interpreted with caution given the very small immigrant sample. Health policymakers should develop targeted strategies to reach immigrant women within preventive screening programs to address these disparities.
+
+**Keywords:** Immigrant; cervical cancer; breast cancer; HIV; sub-Saharan Africa.
 
 ## Study
 
@@ -50,6 +64,10 @@ Stata, with the user-written `egenmore` package for `egen nvals()` (`ssc install
 ## Notes for reuse
 
 The variable `marital_status1` is referred to as `marital_status`, and the region variable `regions` as `region` in the random-effects part of the models; both work through Stata's variable-name abbreviation. Region names are decoded from `v024` within each country before pooling.
+
+## How to cite
+
+Code: Houvessou GM, Freitas da Silveira M, Waldman EA, Mahoche M. Code for: Disparities in cervical and breast cancer screening and HIV testing among immigrant African women in seven sub-Saharan African countries: a cross-sectional study. Zenodo; 2026. https://doi.org/10.5281/zenodo.25131686
 
 ## Corresponding author
 
