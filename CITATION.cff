@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+type: software
+title: "Code for: Disparities in cervical and breast cancer screening and HIV testing among immigrant African women in seven sub-Saharan African countries: a cross-sectional study"
+authors:
+  - family-names: Houvessou
+    given-names: Gbenankpon M.
+    affiliation: "Gertrude H. Sergievsky Center, Vagelos College of Physicians and Surgeons, Columbia University Irving Medical Center"
+  - family-names: Freitas da Silveira
+    given-names: Mariângela
+    affiliation: "Postgraduate Program in Epidemiology, Federal University of Pelotas"
+  - family-names: Waldman
+    given-names: Eliseu Alves
+    affiliation: "Department of Epidemiology, School of Public Health, University of São Paulo"
+  - family-names: Mahoche
+    given-names: Manuel
+    affiliation: "Department of Epidemiology, School of Public Health, University of São Paulo; Faculty of Health Sciences, Lúrio University"
+    orcid: "https://orcid.org/0000-0002-9784-6402"
+    email: manuelmahoche@gmail.com
+license: MIT
+repository-code: "https://github.com/manuelmahoche/disparities-immigrant-women-ssa"
+keywords:
+  - immigrant women
+  - cervical cancer screening
+  - breast cancer screening
+  - HIV testing
+  - sub-Saharan Africa
+  - Demographic and Health Surveys
